@@ -1,3 +1,3 @@
-Longer stories - agile - an idea - a concept of an idea or plan
-issues
-checkboxes or tasks --> Code
+Plan For Issues (Scrum Master):
+
+We are going to continue to use the japanese method of Kanban within team Aaiaa as it was extremely effective last trimester in keeping tasks organized and tracking the progress on each assignment. By using Kanban, the scrum master (Nathan) will be able to track the progression that each team member has made and keep the team on track before delivery day. It is also an effective way to highlight bugs that are in need of attention as every group member can be alerted and help out of necessary.
