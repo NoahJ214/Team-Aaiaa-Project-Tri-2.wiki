@@ -1,4 +1,4 @@
-###Some options:
+### Some options:
 Animals, Sports, Travel, Shoes
 
 ## * Animals
