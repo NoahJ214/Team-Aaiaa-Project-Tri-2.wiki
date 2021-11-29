@@ -8,7 +8,7 @@ Animals, Sports, Travel, Shoes
 
 ## Sports
 1. Noah did this tri 1
-2. There aren't many feature options except for teams and scores
+2. There are many feature options such as teams, scores, and goods
 3. Feels redundant because of how many alternatives there are
 4. Popular website choice
 
@@ -22,4 +22,4 @@ Animals, Sports, Travel, Shoes
 2. Would just become a sale website 
 3. Couldn't actually perform sales
 
-### **CHOSE TRAVEL**
+### **CHOSE SPORTS**
