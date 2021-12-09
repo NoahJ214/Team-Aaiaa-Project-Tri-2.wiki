@@ -4,6 +4,6 @@
 
 **10 pm**  - Move ticket and tangibles on Scrumboard 
 
-**10:30 pm**  - Update README 
+**10:30 pm**  - Update README with tasks done and evidence for each person
 
-# Review for POINTS POINTS POINTS
+Review for POINTS POINTS POINTS
