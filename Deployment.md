@@ -20,8 +20,7 @@
 6. "git fetch --all"
 7. "git reset --hard origin/main"
 8. "virtualenv flask"
-9. "cd .."
-10. "source bin/activate"
-11. "python main.py &"
-12. "ctrl + d and close"
+9. "source bin/activate"
+10. "python main.py &"
+11. "ctrl + d and close"
 * In Intellij, change app.run at bottom of main.py to app.run(debug=True) from app.run(host='0.0.0.0', debug=False) to be able to run locally again
