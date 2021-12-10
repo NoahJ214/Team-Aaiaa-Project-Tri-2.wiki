@@ -6,7 +6,7 @@
 [Deployed Website](http://aaiaa.crabdance.com:5000)
 
 # Updating Deployed Code
-* Planning to update Wednesdays and Saturdays either in class or after school
+* Planning to update Wednesdays, Saturdays, or before review if needed 9:00 PM
  **To Update:**
 * First with .pem file key in new folder by itself, type cmd into location bar to open command prompt
 * In Intellij, change app.run at bottom of main.py to app.run(host='0.0.0.0', debug=False) from app.run(debug=True)
