@@ -6,9 +6,11 @@
 [Deployed Website](http://aaiaa.crabdance.com:5000)
 
 # Updating Deployed Code
-* Planning to update daily either in class or after school
+* Planning to update Wednesdays and Saturdays either in class or after school
  **To Update:**
 * First with .pem file key in new folder by itself, type cmd into location bar to open command prompt
+* In Intellij, change app.run at bottom of main.py to app.run(host='0.0.0.0', debug=False) from app.run(debug=True)
+* Final Push
 1. "ssh -i "TeamAAIAA.pem" ubuntu@ec2-54-151-16-191.us-west-1.compute.amazonaws.com"
 2. "cd flask"
 3. "cd Team-Aaiaa"
