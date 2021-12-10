@@ -14,6 +14,12 @@
 # Updating Code
 * Planning to update daily either in class or after school
 * **To Update:**
-* Open terminal on Raspberry Pi
-* Type "git clone " to connect to our team's GitHub
-* Type "git pull" to pull
+* cd flask
+cd Team-Aaiaa
+ps -ax
+"kill -9" main.py process id on the left
+git fetch --all
+
+virtualenv flask
+cd ..
+source bin/activate
