@@ -16,7 +16,7 @@
 2. "cd flask"
 3. "cd Team-Aaiaa-Project-Tri-2"
 4. "ps -ax"
-5. "kill -9" _main.py (use process id on the left)_
+5. "kill -9 ____" _find main.py in list (use process id on the left for blank space after -9)_
 6. "git fetch --all"
 7. "git reset --hard origin/main"
 8. "virtualenv flask"
