@@ -24,4 +24,4 @@
 10. "source bin/activate"
 11. "python main.py &"
 12. "ctrl + d and close"
-* * In Intellij, change app.run at bottom of main.py to app.run(debug=True) from app.run(host='0.0.0.0', debug=False) to be able to run locally again
+* In Intellij, change app.run at bottom of main.py to app.run(debug=True) from app.run(host='0.0.0.0', debug=False) to be able to run locally again
