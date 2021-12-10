@@ -14,7 +14,7 @@
 * Final Push
 1. "ssh -i "TeamAAIAA.pem" ubuntu@ec2-54-151-16-191.us-west-1.compute.amazonaws.com" (not a link just copy/paste)
 2. "cd flask"
-3. "cd Team-Aaiaa"
+3. "cd Team-Aaiaa-Project-Tri-2"
 4. "ps -ax"
 5. "kill -9" _main.py (use process id on the left)_
 6. "git fetch --all"
