@@ -3,18 +3,21 @@
 * Tim is primary deployment officer, Nate is backup
 * Nate has .pem file key in order to access server
 
+[Deployed Website](http://aaiaa.crabdance.com:5000)
 
 # Updating Deployed Code
 * Planning to update daily either in class or after school
-* **To Update:**
-* "cd flask"
-* "cd Team-Aaiaa"
-* "ps -ax"
-* "kill -9" _main.py (use process id on the left)_
-* "git fetch --all"
-* "git reset --hard origin/main"
-* "virtualenv flask"
-* "cd .."
-* "source bin/activate"
-* "python main.py &"
-* "ctrl + d and close"
+ **To Update:**
+* First with .pem file key in new folder by itself, type cmd into location bar to open command prompt
+1. "ssh -i "TeamAAIAA.pem" ubuntu@ec2-54-151-16-191.us-west-1.compute.amazonaws.com"
+2. "cd flask"
+3. "cd Team-Aaiaa"
+4. "ps -ax"
+5. "kill -9" _main.py (use process id on the left)_
+6. "git fetch --all"
+7. "git reset --hard origin/main"
+8. "virtualenv flask"
+9. "cd .."
+10. "source bin/activate"
+11. "python main.py &"
+12. "ctrl + d and close"
