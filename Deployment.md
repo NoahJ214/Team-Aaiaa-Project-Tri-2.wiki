@@ -19,6 +19,7 @@
 5. "kill -9 ____" _find main.py in list (use process id on the left for blank space after -9)_
 6. "git fetch --all"
 7. "git reset --hard origin/main"
+8. "pip3 install -r requirements.txt"
 8. "virtualenv flask"
 9. "cd .."
 10. "source bin/activate"
