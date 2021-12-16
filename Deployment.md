@@ -19,11 +19,13 @@
 5. "kill -9 ____" _find main.py in list (use process id on the left for blank space after -9)_
 6. "git fetch --all"
 7. "git reset --hard origin/main"
-8. "pip3 install -r requirements.txt"
 8. "virtualenv flask"
 9. "cd .."
 10. "source bin/activate"
 11. "cd Team-Aaiaa-Project-Tri-2"
-12. "python main.py &"
-13. "ctrl + d and close"
+12. "pip3 install -r requirements.txt"
+13. "sudo apt update"
+14. "sudo apt upgrade"
+15. "python main.py &"
+16. "ctrl + d and close"
 * In Intellij, change app.run at bottom of main.py to app.run(debug=True) from app.run(host='0.0.0.0', debug=False) and push after done with deployment to be able to run locally again
