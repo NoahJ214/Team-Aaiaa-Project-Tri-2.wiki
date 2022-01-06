@@ -1,4 +1,3 @@
-William Du:
 TT4 Notes
 
 **Procedures**
