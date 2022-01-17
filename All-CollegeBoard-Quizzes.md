@@ -15,4 +15,5 @@ Ritvik : [MCQ CollegeBoard](https://drive.google.com/file/d/1sN-Gr0nwsTX4Unp8cYw
 Corrections:
 
 3.16; Q2; B, because A describes a benefit of the mode, while omitting details is a clear limitation
+
 3.17; Q3; A + D because both these algorithms give efficiency that runs in a reasonable amount of time, while B & C do not. 
