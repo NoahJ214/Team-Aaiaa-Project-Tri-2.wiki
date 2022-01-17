@@ -8,7 +8,7 @@ Corrections:
 C because this would allow the student to identify the location where a negative value occurs then it will repeat until there are no more negative values.
 
 C because there is only four colors so 1,4 would be correct then choose another color.
-
+---------------------------------------------------------------------------------------------
 3.16 + 3.17 + 3.18
 Ritvik : [MCQ CollegeBoard](https://drive.google.com/file/d/1sN-Gr0nwsTX4Unp8cYwHgRJn5a48DQit/view?usp=sharing)
 
