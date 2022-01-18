@@ -19,7 +19,7 @@ Library, Dependencies, Import
 
 [Web API](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py), REST, FETCH, Async, Request, Response
 
-Blueprints
+[Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py) --> Line 5; creating actual blueprint
 
 [MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py)
 
