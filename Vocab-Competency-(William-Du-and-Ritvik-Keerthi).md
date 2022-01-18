@@ -13,7 +13,7 @@ Metadata
 
 Computer Network, Parallel/Distributed computing
 
-Protocol, TCP/IP, HTTP, GET, POST
+Protocol, TCP/IP, HTTP, [GET, POST](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/main.py) --> Line 28; represent GET and POST methods
 
 Library, Dependencies, Import
 
