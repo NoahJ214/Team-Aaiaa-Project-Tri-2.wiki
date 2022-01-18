@@ -1,4 +1,4 @@
-Vocab Competency
+**Vocab Competency**
 -------------------
 William Du and Ritvik Keerthi
 
