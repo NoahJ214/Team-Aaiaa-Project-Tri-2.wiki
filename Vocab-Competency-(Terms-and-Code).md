@@ -21,7 +21,7 @@ Library, Dependencies, Import
 
 Blueprints
 
-MVC
+[MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py)
 
 Code Sequence, Procedures/Functions, Procedural Abstraction
 
