@@ -29,4 +29,4 @@ OOP, Class, Attribute, Method, Object
 
 [CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
 
-[Sort, Search-Linear/Binary](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py) --> On line 117 (search bar)
+[Sort, Search-Linear/Binary](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py) --> From line 117-130 (search bar)
