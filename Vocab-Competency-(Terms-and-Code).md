@@ -27,6 +27,6 @@ Code Sequence, Procedures/Functions, Procedural Abstraction
 
 OOP, Class, Attribute, Method, Object
 
-CRUD
+[CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
 
 Sort, Search-Linear/Binary
