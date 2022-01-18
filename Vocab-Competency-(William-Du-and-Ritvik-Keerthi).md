@@ -1,6 +1,6 @@
 **Vocab Competency**
 -------------------
-By: William Du and Ritvik Keerthi
+
 
 
 Binary/Hexadecimal, Bit, Nibble, Byte
