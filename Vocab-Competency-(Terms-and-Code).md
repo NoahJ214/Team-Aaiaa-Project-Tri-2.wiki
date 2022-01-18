@@ -17,7 +17,7 @@ Protocol, TCP/IP, HTTP, GET, POST
 
 Library, Dependencies, Import
 
-Web API, REST, FETCH, Async, Request, Response (Link to Web API)[https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py]
+[Web API](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py), REST, FETCH, Async, Request, Response
 
 Blueprints
 
