@@ -3,7 +3,7 @@
 
 
 
-[Binary/Hexadecimal, Bit, Nibble, Byte]()
+[Binary/Hexadecimal, Bit, Nibble, Byte](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/templates/pbl/binary.html)
 ```
 function setConversions(binary) {
       document.getElementById('binary').innerHTML = binary;
@@ -55,7 +55,7 @@ import requests
 from crud.model import Users
 ```
 
-[Web API, REST, FETCH, Async, Request, Response](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
+[Web API, REST, FETCH, Async, Request, Response](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/main.py)
 ```
 @app.route('/covid19', methods=['GET', 'POST'])
 def covid19():
