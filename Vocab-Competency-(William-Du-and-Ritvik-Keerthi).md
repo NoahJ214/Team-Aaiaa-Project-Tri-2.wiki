@@ -27,7 +27,22 @@ def Ritvik():
 
 Library, Dependencies, Import
 
-[Web API](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py), REST, FETCH, Async, Request, Response
+[Web API, REST, FETCH, Async, Request, Response](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
+```
+if request.form:
+        po = Users(
+            request.form.get("name"),
+            request.form.get("email"),
+            request.form.get("password"),
+            request.form.get("team")
+        )
+        po.create()
+
+req = request.get_json()
+    term = req['term']
+    response = make_response(jsonify(users_ilike(term)), 200)
+    return response
+```
 
 [Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py) 
 
