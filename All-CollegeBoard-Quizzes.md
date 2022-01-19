@@ -19,3 +19,10 @@ Corrections:
 3.16; Q2; B, because A describes a benefit of the mode, while omitting details is a clear limitation
 
 3.17; Q3; A + D because both these algorithms give efficiency that runs in a reasonable amount of time, while B & C do not. 
+
+
+William: [MCQ CollegeBoard](https://drive.google.com/file/d/1TtbDex4wTv-kb4-t6OyGxqfSCf2X3cWf/view?usp=sharing)
+
+3.16; Q2; B, because it simulations the model that is used. There may be many reasons for using a simplified model, including ease of implementation.
+3.16; Q3; D and A As the size of the list grows, the number of steps needed to sort the list grows at a linear rate. and  The number of steps for this algorithm is equal to the length of the list squared, as the number of steps is equal to n2 for a list of size n. This is an example of a polynomial efficiency and indicates that the algorithm runs in a reasonable amount of time.
+
