@@ -60,12 +60,37 @@ nba_api = Blueprint('api', __name__,
                     static_folder='static', static_url_path='static/nba_api')
 ```
 
-[MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py)
+[MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/crud.html)
+```
+<div class="row mb-4 bg-light text-dark rounded-3">
+
+                <div class="col-md-3">
+                    <div class="p-5 mb-4 bg-light text-dark rounded-3">
+                        <h2>Read</h2>
+                        <form method="POST" ID="read" action={{url_for('crud.read')}} >
+                            <table id="read_table">
+                                <tr><th><label for="read_userid">ID</label></th></tr>
+                                <tr>
+                                    <td>
+                                        <select name="userid" id="read_userid">
+                                            <optgroup label="userid">
+                                                {% for row in table %}
+                                                    <option label="{{ row['userID'] }}">{{ row['userID'] }}</option>
+                                                {% endfor %}
+                                            </optgroup>
+                                    </select>
+                                    </td>
+                                    <td>
+                                        <input type="submit" value="Read">
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </div>
+                </div>
 ```
 
-```
-
-Code Sequence, Procedures/Functions, Procedural Abstraction
+[Code Sequence, Procedures/Functions, Procedural Abstraction]()
 
 OOP, Class, Attribute, Method, Object
 
