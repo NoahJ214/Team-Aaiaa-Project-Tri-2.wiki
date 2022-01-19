@@ -5,7 +5,7 @@
 
 Binary/Hexadecimal, Bit, Nibble, Byte
 
-Data, Data Abstraction
+Data, Data Abstraction:
 
 Lossless/Lossy Compression
 
