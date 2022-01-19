@@ -39,11 +39,73 @@ nba_api = Blueprint('api', __name__,
 ```
 
 [MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py)
+```
+
+```
 
 Code Sequence, Procedures/Functions, Procedural Abstraction
 
 OOP, Class, Attribute, Method, Object
 
 [CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
+```
+@app_crud.route('/')
+def crud():
+    """obtains all Users from table and loads Admin Form"""
+    return render_template("crud.html", table=users_all())
 
-[Sort, Search-Linear/Binary]()
+
+# CRUD create/add
+@app_crud.route('/create/', methods=["POST"])
+def create():
+    """gets data from form and add it to Users table"""
+    if request.form:
+        po = Users(
+            request.form.get("name"),
+            request.form.get("email"),
+            request.form.get("password"),
+            request.form.get("team")
+        )
+        po.create()
+    return redirect(url_for('crud.crud'))
+
+
+# CRUD read
+@app_crud.route('/read/', methods=["POST"])
+def read():
+    """gets userid from form and obtains corresponding data from Users table"""
+    table = []
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            table = [po.read()]  # placed in list for easier/consistent use within HTML
+    return render_template("crud.html", table=table)
+
+
+# CRUD update
+@app_crud.route('/update/', methods=["POST"])
+def update():
+    """gets userid and name from form and filters and then data in  Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        name = request.form.get("name")
+        po = user_by_id(userid)
+        if po is not None:
+            po.update(name)
+    return redirect(url_for('crud.crud'))
+
+
+# CRUD delete
+@app_crud.route('/delete/', methods=["POST"])
+def delete():
+    """gets userid from form delete corresponding record from Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            po.delete()
+    return redirect(url_for('crud.crud'))
+```
+
+[Sort, Search-Linear/Binary]
