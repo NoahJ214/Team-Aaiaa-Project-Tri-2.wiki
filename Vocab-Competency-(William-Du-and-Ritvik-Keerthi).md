@@ -25,7 +25,14 @@ def Ritvik():
 
 ```
 
-Library, Dependencies, Import
+[Library, Dependencies, Import](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+from flask_restful import Api, Resource
+import requests
+
+from crud.model import Users
+```
 
 [Web API, REST, FETCH, Async, Request, Response](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
 ```
