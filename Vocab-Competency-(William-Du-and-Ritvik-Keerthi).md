@@ -23,7 +23,7 @@ Computer Network, Parallel/Distributed computing
 def Ritvik():
     return render_template("ritvik.html")
 
-
+```
 
 Library, Dependencies, Import
 
