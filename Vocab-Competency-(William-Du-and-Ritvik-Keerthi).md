@@ -3,7 +3,7 @@
 
 
 
-[Binary/Hexadecimal, Bit, Nibble, Byte]
+[Binary/Hexadecimal, Bit, Nibble, Byte]()
 ```
 function setConversions(binary) {
       document.getElementById('binary').innerHTML = binary;
@@ -109,8 +109,18 @@ nba_api = Blueprint('api', __name__,
                 </div>
 ```
 
-[Code Sequence, Procedures/Functions, Procedural Abstraction]()
-
+[Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
+```
+@nba_api.route('/nba')
+def nba():
+    if len(nba_data) == 0:
+        _init_nba()
+    id = random.randint(0, len(nba_data)-1)
+    nba=nba_data[id]["nba"]
+    location=locations[id]
+    color=colors[id]
+    return render_template("layouts/NBATEAMS.html", nba=nba, location=location, color=color)
+```
 OOP, Class, Attribute, Method, Object
 
 [CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
