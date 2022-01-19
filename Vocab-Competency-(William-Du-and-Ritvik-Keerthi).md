@@ -14,6 +14,16 @@ function setConversions(binary) {
       // DOM assignment to Decimal conversion
       let number = parseInt(binary, 2);
       document.getElementById('decimal').innerHTML = parseInt(binary, 2).toString(10);
+
+const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
+  // return string with current value of each bit
+  function getBits() {
+    let bits = "";
+    for(let i = 0; i < BITS; i++) {
+      bits = bits + document.getElementById('digit' + i).value;
+    }
+    return bits;
+  }
 ```
 
 Data, Data Abstraction
