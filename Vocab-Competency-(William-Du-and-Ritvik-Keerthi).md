@@ -26,7 +26,24 @@ const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
   }
 ```
 
-Data, Data Abstraction
+[Data, Data Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/search.html)
+```
+# Search Form
+@app_crud.route('/search/')
+def search():
+    """loads form to search Users data"""
+    return render_template("search.html")
+
+
+# Search request and response
+@app_crud.route('/search/term/', methods=["POST"])
+def search_term():
+    """ obtain term/search request """
+    req = request.get_json()
+    term = req['term']
+    response = make_response(jsonify(users_ilike(term)), 200)
+    return response
+```
 
 Lossless/Lossy Compression
 
