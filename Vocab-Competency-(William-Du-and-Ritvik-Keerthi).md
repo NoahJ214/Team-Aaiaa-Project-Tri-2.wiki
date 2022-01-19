@@ -3,9 +3,20 @@
 
 
 
-Binary/Hexadecimal, Bit, Nibble, Byte
+[Binary/Hexadecimal, Bit, Nibble, Byte]
+```
+function setConversions(binary) {
+      document.getElementById('binary').innerHTML = binary;
+      // DOM assignment to Octal conversion
+      document.getElementById('octal').innerHTML = parseInt(binary, 2).toString(8);
+      // DOM assignment to Hexadecimal conversion
+      document.getElementById('hexadecimal').innerHTML = parseInt(binary, 2).toString(16);
+      // DOM assignment to Decimal conversion
+      let number = parseInt(binary, 2);
+      document.getElementById('decimal').innerHTML = parseInt(binary, 2).toString(10);
+```
 
-Data, Data Abstraction:
+Data, Data Abstraction
 
 Lossless/Lossy Compression
 
@@ -36,19 +47,17 @@ from crud.model import Users
 
 [Web API, REST, FETCH, Async, Request, Response](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
 ```
-if request.form:
-        po = Users(
-            request.form.get("name"),
-            request.form.get("email"),
-            request.form.get("password"),
-            request.form.get("team")
-        )
-        po.create()
+@app.route('/covid19', methods=['GET', 'POST'])
+def covid19():
+    url = "https://corona-virus-world-and-india-data.p.rapidapi.com/api"
+    headers = {
+        'x-rapidapi-key': "dec069b877msh0d9d0827664078cp1a18fajsn2afac35ae063",
+        'x-rapidapi-host': "corona-virus-world-and-india-data.p.rapidapi.com"
+    }
 
-req = request.get_json()
-    term = req['term']
-    response = make_response(jsonify(users_ilike(term)), 200)
-    return response
+    response = requests.request("GET", url, headers=headers)
+
+    return render_template("starter/covid19.html", stats=response.json())
 ```
 
 [Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py) 
