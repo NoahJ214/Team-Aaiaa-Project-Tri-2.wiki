@@ -4,6 +4,9 @@
 
 
 [Binary/Hexadecimal, Bit, Nibble, Byte](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/templates/pbl/binary.html): Binary is a system that uses the numbers zero and one. They can be used to store data, perform calculations, and also be used as a on/off or true/false one being true/on and zero being false/off. Hexadecimal is a base-16 numbering system it shows numbers zero to nine and letters A to F which adds up to 16, an example would be 7B316. A Nibble is four bits or half of a byte. A bit is the smallest increment of data storage and you would divide one bit by eight to get a byte.
+
+![lmao'](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJmnL0VlepU9gdxpnyYguH9HUpjKUJX4loHglYAkK6BOImtu3S5ELMLl3qoKWj-0pxxQ&usqp=CAU)
+
 ```
 function setConversions(binary) {
       document.getElementById('binary').innerHTML = binary;
