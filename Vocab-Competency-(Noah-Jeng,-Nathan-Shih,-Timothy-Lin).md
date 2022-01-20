@@ -40,8 +40,9 @@
 
 **GET, POST**
 
-* 
-Library, Dependencies, Import
+* GET is viewing data and not changing it, for example a static html page. POST is viewing data and changing it if the user decides to, like a search page that shows data based on user input.
+
+**Library, Dependencies, Import**
 
 * A library is a collection of prewritten code that can help perform tasks when coding.
 
@@ -50,6 +51,10 @@ Library, Dependencies, Import
 * Import is the process of bringing in external sources to your code
 
 **Web API, REST, FETCH, Async, Request, Response**
+
+* A web API is a way to access information and data from database, essentially allowing two applications to communicate with each other.
+
+* REST API is a bu even zhidao
 
 Blueprints
 
