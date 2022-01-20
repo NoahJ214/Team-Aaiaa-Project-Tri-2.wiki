@@ -222,7 +222,6 @@ Sort, Search-Linear/Binary: Search linear/binary is a method that is used to fin
 ```
 def binary_search(arr, l, h, x):
  
-    # Check base case
     if h >= l:
  
         m = (h + l) // 2
@@ -241,7 +240,6 @@ def binary_search(arr, l, h, x):
     else:
         return -1
  
-# Test array
 arr = [ 17, 18, 26, 27, 40, 50 ]
 x = 10
  
