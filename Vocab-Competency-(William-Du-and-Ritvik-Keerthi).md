@@ -46,7 +46,6 @@ def search_term():
 ```
 
 Lossless/Lossy Compression: Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
-
 Metadata
 
 Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
@@ -143,7 +142,7 @@ def nba():
 ```
 OOP, Class, Attribute, Method, Object: OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier
 
-[CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
+[CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py): CRUD stands for create, read, update, and delete and is needed for a database to run by creating new data, reading the data, updating the already existing data, and delete the already existing data.
 ```
 @app_crud.route('/')
 def crud():
