@@ -44,15 +44,6 @@ print(converter())
 **Metadata**
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
-```
-Turtleimage = PIL.Image.open("nathanReallyLikesTurtles.png")
-#image to open
-
-width, height = Turtleimage.size
-#get width and height from output
-
-print(width, height)
-```
 
 **Computer Network, Parallel/Distributed computing**
 
@@ -60,9 +51,9 @@ print(width, height)
 
 **Protocol, TCP/IP, HTTP**
 
-* A computer protocol is like a set of rules that is followed when transmitting data between computers.
+* A computer protocol is like a set of rules that is followed when transmitting data between computers. (Kind of like traffic laws)
 
-* TCP: Transmission control protocol, checks if all of the data was transmitted properly
+* TCP: Transmission control protocol, checks if all of the data was transmitted properly 
 
 * IP: Internet protocol, works with TCP to make sure data is formatted and transmitted correctly
 
