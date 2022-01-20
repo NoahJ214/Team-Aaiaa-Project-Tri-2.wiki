@@ -219,3 +219,36 @@ def delete():
 ```
 
 Sort, Search-Linear/Binary: Search linear/binary is a method that is used to find something in a list. It looks from the start to the end and can also sort the list.
+```
+def binary_search(arr, l, h, x):
+ 
+    # Check base case
+    if h >= l:
+ 
+        m = (h + l) // 2
+ 
+        
+        if arr[m] == x:
+            return m
+ 
+     
+        elif arr[m] > x:
+            return binary_search(arr, l, m - 1, x)
+ 
+        else:
+            return binary_search(arr, m + 1, h, x)
+ 
+    else:
+        return -1
+ 
+# Test array
+arr = [ 17, 18, 26, 27, 40, 50 ]
+x = 10
+ 
+result = binary_search(arr, 0, len(arr)-1, x)
+ 
+if result != -1:
+    print("Element exists at this index:", str(result))
+else:
+    print("Element does not exist in array")
+```
