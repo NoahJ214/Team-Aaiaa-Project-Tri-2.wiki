@@ -52,8 +52,8 @@ print("This is source code") --> Converted to executable; this is lossless
 
 Lossy Compression
 import requests
-url = 'http://file.api.wechat.com/cgi-bin/media/upload?access_token=ACCESS_TOKEN&type=TYPE'
-files = {'media': open('test.jpg', 'rb')}
+url = 'http://file.api.com'
+files = {'media': open('blahblah.jpg', 'rb')}
 requests.post(url, files=files)
 ```
 Metadata: Metadata takes a set of already excising data and gives more information and data on that original piece of data.
