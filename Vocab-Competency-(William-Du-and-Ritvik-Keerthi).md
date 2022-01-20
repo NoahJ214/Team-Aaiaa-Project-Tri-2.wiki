@@ -56,8 +56,14 @@ url = 'http://file.api.com'
 files = {'media': open('blahblah.jpg', 'rb')}
 requests.post(url, files=files)
 ```
-Metadata: Metadata takes a set of already excising data and gives more information and data on that original piece of data.
+Metadata: Metadata takes a set of already existing data and gives more information and data on that original piece of data.
+```
+pip install python3
+from importlib.metadata import version  
+version('python3')
 
+Gets version OF python package (data of data)
+```
 Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
 
 
