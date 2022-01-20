@@ -155,7 +155,7 @@ def nba():
     color=colors[id]
     return render_template("layouts/NBATEAMS.html", nba=nba, location=location, color=color)
 ```
-[OOP, Class, Attribute, Method, Object](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py): OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier
+[OOP, Class, Attribute, Method, Object](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py): OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier. A class is a method that is used to set a name for something. A method is a way that code is used to overcome something like an algorithm. Last we can is a variable that is assigned so it is easier to time a different file so it can connect or extend.
 ```
 class Users(db.Model):
     # define the Users schema
