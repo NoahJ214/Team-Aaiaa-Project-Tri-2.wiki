@@ -66,7 +66,22 @@ print(converter())
 **Library, Dependencies, Import**
 
 * A library is a collection of prewritten code that can help perform tasks when coding.
+```
+import random
+from monkey import *
+from vocab import *
 
+#Random Array Generator---------------------------------
+
+def randArray():
+  rArray = []
+  for i in range(random.randrange(1, 50)):
+    rArray.append(random.randrange(1, 1000))
+  return rArray
+
+ranArray = randArray()
+print(ranArray)
+```
 * Dependencies are code that depends on the imported source in order to work
 
 * Import is the process of bringing in external sources to your code
