@@ -45,8 +45,17 @@ def search_term():
     return response
 ```
 
-Lossless/Lossy Compression: Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
+[Lossless/Lossy Compression](): Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
+```
+Lossless Compression
+print("This is source code") --> Converted to executable; this is lossless
 
+Lossy Compression
+import requests
+url = 'http://file.api.wechat.com/cgi-bin/media/upload?access_token=ACCESS_TOKEN&type=TYPE'
+files = {'media': open('test.jpg', 'rb')}
+requests.post(url, files=files)
+```
 Metadata: Metadata takes a set of already excising data and gives more information and data on that original piece of data.
 
 Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
