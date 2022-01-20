@@ -155,8 +155,23 @@ def nba():
     color=colors[id]
     return render_template("layouts/NBATEAMS.html", nba=nba, location=location, color=color)
 ```
-OOP, Class, Attribute, Method, Object: OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier
+[OOP, Class, Attribute, Method, Object](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/model.py): OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier
+```
+class Users(db.Model):
+    # define the Users schema
+    userID = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(255), unique=False, nullable=False)
+    email = db.Column(db.String(255), unique=True, nullable=False)
+    password = db.Column(db.String(255), unique=False, nullable=False)
+    team = db.Column(db.String(255), unique=False, nullable=False)
 
+    # constructor of a User object, initializes of instance variables within object
+    def __init__(self, name, email, password, team):
+        self.name = name
+        self.email = email
+        self.password = password
+        self.team = team
+```
 [CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py): CRUD stands for create, read, update, and delete and is needed for a database to run by creating new data, reading the data, updating the already existing data, and delete the already existing data.
 ```
 @app_crud.route('/')
