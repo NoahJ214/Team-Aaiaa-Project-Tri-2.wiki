@@ -44,6 +44,15 @@ print(converter())
 **Metadata**
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
+```
+Turtleimage = PIL.Image.open("nathanReallyLikesTurtles.png")
+#image to open
+
+width, height = Turtleimage.size
+#get width and height from output
+
+print(width, height)
+```
 
 **Computer Network, Parallel/Distributed computing**
 
