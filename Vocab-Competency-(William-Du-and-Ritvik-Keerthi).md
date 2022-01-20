@@ -45,18 +45,7 @@ def search_term():
     return response
 ```
 
-[Lossless/Lossy Compression](): Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
-
-```
-Lossless
-print("This is source code")
-
-Lossy (uploading jpeg file)
-import requests
-url = 'http://file.api.com'
-files = {'media': open('blahblah.jpg', 'rb')}
-requests.post(url, files=files)
-```
+Lossless/Lossy Compression: Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
 Metadata
 
 Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
@@ -100,7 +89,7 @@ def covid19():
     return render_template("starter/covid19.html", stats=response.json())
 ```
 
-[Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py) 
+[Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py): a blueprint is the plan used to make a page or software.
 
 ``` 
 nba_api = Blueprint('api', __name__,
@@ -139,7 +128,7 @@ nba_api = Blueprint('api', __name__,
                 </div>
 ```
 
-[Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py)
+[Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py): A code sequence is a order of steps written in chronological order. Functions and procedures are a set of code that is made to overcome a specific task and procedural abstraction is our code written in sections that can read the part that it is in.
 ```
 @nba_api.route('/nba')
 def nba():
@@ -151,7 +140,7 @@ def nba():
     color=colors[id]
     return render_template("layouts/NBATEAMS.html", nba=nba, location=location, color=color)
 ```
-OOP, Class, Attribute, Method, Object
+OOP, Class, Attribute, Method, Object: OOP stands for object-oriented programming and is used for sorting software design for data, and objects or data. An attribute defines an element, file, or object in a file so it is able to find it easier
 
 [CRUD](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
 ```
