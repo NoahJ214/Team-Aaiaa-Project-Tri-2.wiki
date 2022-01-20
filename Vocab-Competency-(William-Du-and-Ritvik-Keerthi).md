@@ -71,7 +71,7 @@ Gets version OF python package (data of data)
 aaiaa.crabdance.com
 ```
 
-[GET, POST](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/main.py): GET refers to viewing something but not changing it in any way. But POST means that it is being changed for example a search feature gets the data and the post would change it if the user decides to.
+[GET, POST](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/main.py): GET refers to viewing something but not changing it in any way. But POST means that it is being changed for example a search feature gets the data and the post would change it if the user decides, going to the server.
 
 ```
 @app.route('/ritvik/', methods=['GET', 'POST'])
@@ -80,7 +80,7 @@ def Ritvik():
 
 ```
 
-[Library, Dependencies, Import](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py): A library is a resource that the code uses to import other sources from the web to add on to the page. Dependencies means that the code relies on the import to be added on in order for the code to work.
+[Library, Dependencies, Import](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py): A library is a resource that the code uses to import other sources from the web to add on to the page. Dependencies are the version number required for the certain package to run in a specific program. Imports can import files or packages from a library to be used in code. 
 ```
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 from flask_restful import Api, Resource
@@ -104,7 +104,7 @@ def covid19():
     return render_template("starter/covid19.html", stats=response.json())
 ```
 
-[Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py): a blueprint is the plan used to make a page or software.
+[Blueprints](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/api/basketball.py): Allows APIs to be created on a webpage without having having to set a route in a python file (main.py)
 
 ``` 
 nba_api = Blueprint('api', __name__,
