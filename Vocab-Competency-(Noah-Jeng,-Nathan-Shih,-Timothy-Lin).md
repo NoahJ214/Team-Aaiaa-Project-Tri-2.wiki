@@ -1,4 +1,4 @@
-Binary/Hexadecimal, Bit, Nibble, Byte
+**Binary/Hexadecimal, Bit, Nibble, Byte**
 
 * Binary is a system that computers use to operate. It uses zeros and ones in order to store data. Multiple digits of binary can be used to represent larger numbers and perform operations. It uses powers of 2 in order to represent these numbers. For example, the number 10 can be represented in binary by the value 1010, since it is 2^3+2^1, since those are the "true" values.
 
@@ -10,25 +10,25 @@ Binary/Hexadecimal, Bit, Nibble, Byte
 
 * A nibble is 4 binary digits, or half of a byte
 
-Data, Data Abstraction
+**Data, Data Abstraction**
 
 * Data abstraction is the process of hiding details of the data representation in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
 
-Lossless/Lossy Compression
+**Lossless/Lossy Compression**
 
 * Lossless compression is the process of reducing the file size of data without losing any of the data. For example, when using a lossless compression algorithm on a picture, the file size gets smaller but the picture quality remains the same. 
 
 * Lossy compression is the process of reducing the file size by losing data. Unlike lossless compression, when using a lossy compression algorithm on an image the file size is reduced at the expense of the quality. 
 
-Metadata
+**Metadata**
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
 
-Computer Network, Parallel/Distributed computing
+**Computer Network, Parallel/Distributed computing**
 
 * A computer network is the connection of multiple computers in order to share data with each other. Parallel computing is splitting up a task into smaller pieces and running the pieces at the same time on separate computers. Distributed computing is the system in which parts of a software are shared among multiple computers. 
 
-Protocol, TCP/IP, HTTP
+**Protocol, TCP/IP, HTTP**
 
 * A computer protocol is like a set of rules that is followed when transmitting data between computers.
 
@@ -38,7 +38,7 @@ Protocol, TCP/IP, HTTP
 
 * HTTP: Hypertext transfer protocol, how files are sent to the internet. 
 
-GET, POST
+**GET, POST**
 
 * 
 Library, Dependencies, Import
@@ -49,7 +49,7 @@ Library, Dependencies, Import
 
 * Import is the process of bringing in external sources to your code
 
-Web API, REST, FETCH, Async, Request, Response
+**Web API, REST, FETCH, Async, Request, Response**
 
 Blueprints
 
