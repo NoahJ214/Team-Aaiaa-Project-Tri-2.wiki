@@ -56,7 +56,7 @@ Computer Network, Parallel/Distributed computing: A computer network is a group 
 aaiaa.crabdance.com
 ```
 
-[GET, POST](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/main.py) 
+[GET, POST](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/main.py): GET refers to viewing something but not changing it in any way. But POST means that it is being changed for example a search feature gets the data and the post would change it if the user decides to.
 
 ```
 @app.route('/ritvik/', methods=['GET', 'POST'])
@@ -65,7 +65,7 @@ def Ritvik():
 
 ```
 
-[Library, Dependencies, Import](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py)
+[Library, Dependencies, Import](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/app_crud.py): A library is a resource that the code uses to import other sources from the web to add on to the page. Dependencies means that the code relies on the import to be added on in order for the code to work.
 ```
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 from flask_restful import Api, Resource
@@ -74,7 +74,7 @@ import requests
 from crud.model import Users
 ```
 
-[Web API, REST, FETCH, Async, Request, Response](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/main.py)
+[Web API, REST, FETCH, Async, Request, Response](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/main.py): An API stands for application program interface and is a framework for making HTTP pages which the data can be pulled out and into your own page. REST stands for representational state transfer and means that allows you to send a request and get a response over and over like an API. Fetch allows you to request for data then when it returns you can use it. Async is short for as asynchronous meaning that it will happen autonomously or by its self. Last, response is what is being pulled back.
 ```
 @app.route('/covid19', methods=['GET', 'POST'])
 def covid19():
@@ -98,7 +98,7 @@ nba_api = Blueprint('api', __name__,
                     static_folder='static', static_url_path='static/nba_api')
 ```
 
-[MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/crud.html)
+[MVC](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/crud.html): MVC stands for model view controller the model handed data logic. The view shows the information that is gain from the model and the controller controls the data that is being passed along.
 ```
 <div class="row mb-4 bg-light text-dark rounded-3">
 
