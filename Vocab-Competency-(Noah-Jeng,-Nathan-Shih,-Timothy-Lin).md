@@ -28,9 +28,26 @@ Computer Network, Parallel/Distributed computing
 
 * A computer network is the connection of multiple computers in order to share data with each other. Parallel computing is splitting up a task into smaller pieces and running the pieces at the same time on separate computers. Distributed computing is the system in which parts of a software are shared among multiple computers. 
 
-Protocol, TCP/IP, HTTP, GET, POST
+Protocol, TCP/IP, HTTP
 
+* A computer protocol is like a set of rules that is followed when transmitting data between computers.
+
+* TCP: Transmission control protocol, checks if all of the data was transmitted properly
+
+* IP: Internet protocol, works with TCP to make sure data is formatted and transmitted correctly
+
+* HTTP: Hypertext transfer protocol, how files are sent to the internet. 
+
+GET, POST
+
+* 
 Library, Dependencies, Import
+
+* A library is a collection of prewritten code that can help perform tasks when coding.
+
+* Dependencies are code that depends on the imported source in order to work
+
+* Import is the process of bringing in external sources to your code
 
 Web API, REST, FETCH, Async, Request, Response
 
