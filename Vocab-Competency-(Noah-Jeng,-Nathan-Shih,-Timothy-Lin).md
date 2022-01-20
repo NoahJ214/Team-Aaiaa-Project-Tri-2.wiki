@@ -12,14 +12,21 @@ Binary/Hexadecimal, Bit, Nibble, Byte
 
 Data, Data Abstraction
 
+* Data abstraction is the process of hiding details of the data representation in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
 
 Lossless/Lossy Compression
 
+* Lossless compression is the process of reducing the file size of data without losing any of the data. For example, when using a lossless compression algorithm on a picture, the file size gets smaller but the picture quality remains the same. 
+
+* Lossy compression is the process of reducing the file size by losing data. Unlike lossless compression, when using a lossy compression algorithm on an image the file size is reduced at the expense of the quality. 
 
 Metadata
 
+* Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
 
 Computer Network, Parallel/Distributed computing
+
+* A computer network is the connection of multiple computers in order to share data with each other. Parallel computing is splitting up a task into smaller pieces and running the pieces at the same time on separate computers. Distributed computing is the system in which parts of a software are shared among multiple computers. 
 
 Protocol, TCP/IP, HTTP, GET, POST
 
