@@ -218,7 +218,7 @@ def delete():
     return redirect(url_for('crud.crud'))
 ```
 
-Sort, Search-Linear/Binary: Search linear/binary is a method that is used to find something in a list. It looks from the start to the end and can also sort the list.
+[Sort, Search-Linear/Binary](): Search linear/binary is a method that is used to find something in a list. It looks from the start to the end and can also sort the list.
 ```
 def binary_search(arr, l, h, x):
  
