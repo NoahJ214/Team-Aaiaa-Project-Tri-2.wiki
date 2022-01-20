@@ -45,7 +45,7 @@ def search_term():
     return response
 ```
 
-Lossless/Lossy Compression: Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
+[Lossless/Lossy Compression](): Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
 
 ```
 Lossless
