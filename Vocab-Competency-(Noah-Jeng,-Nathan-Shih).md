@@ -54,13 +54,21 @@
 
 * A web API is a way to access information and data from database, essentially allowing two applications to communicate with each other.
 
-* REST API is a bu even zhidao
+* REST API, Representational state transfer API, an API that lets you request data and have it updated 
 
-Blueprints
+**Blueprints**
 
-MVC
+* A plan that is used to create a page 
 
-Code Sequence, Procedures/Functions, Procedural Abstraction
+**MVC**
+
+* Model View Controller, or MVC, shows the information that is obtained from the model, and the controller controls the data that passes through
+
+**Code Sequence, Procedures/Functions, Procedural Abstraction**
+
+* A code sequence is a list of steps in code that are performed in order 
+
+* A procedure/function is a piece of code that's purpose is to perform a task 
 
 OOP, Class, Attribute, Method, Object
 
