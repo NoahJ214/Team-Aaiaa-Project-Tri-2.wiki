@@ -26,7 +26,7 @@ const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
   }
 ```
 
-[Data, Data Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/search.html)
+[Data, Data Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/search.html): Data Abstraction takes already existing data which is information for example an a database and abstracting it from there then putting it else where.
 ```
 # Search Form
 @app_crud.route('/search/')
@@ -45,11 +45,10 @@ def search_term():
     return response
 ```
 
-Lossless/Lossy Compression
-
+Lossless/Lossy Compression: Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
 Metadata
 
-Computer Network, Parallel/Distributed computing
+Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
 
 
 [Protocol, TCP/IP, HTTP,](aaiaa.crabdance.com) --> Deployed Website shows HTTP + Protocol use 
