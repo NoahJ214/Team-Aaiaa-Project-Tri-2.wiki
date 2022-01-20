@@ -3,7 +3,7 @@
 
 
 
-[Binary/Hexadecimal, Bit, Nibble, Byte](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/templates/pbl/binary.html)
+[Binary/Hexadecimal, Bit, Nibble, Byte](https://github.com/Rebecca-123/m223_team_lovelace/blob/main/templates/pbl/binary.html):
 ```
 function setConversions(binary) {
       document.getElementById('binary').innerHTML = binary;
