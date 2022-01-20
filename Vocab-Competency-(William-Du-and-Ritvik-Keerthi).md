@@ -64,8 +64,7 @@ version('python3')
 
 Gets version OF python package (data of data)
 ```
-Computer Network, Parallel/Distributed computing: A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
-
+[Computer Network, Parallel/Distributed computing](): A computer network is a group of computers that gather and share data with each other. Parallel computing has many process that are carried out all at the same time and distributed computing means software from other computers but run as a single system.
 
 [Protocol, TCP/IP, HTTP,](aaiaa.crabdance.com) --> Deployed Website shows HTTP + Protocol use: A protocol is a way that we use to format data and procedures. TCP stands for transmission control protocol and checks if all of the data is transmitted and received like how it was when it was first transmitted. IP stands for internet protocol and is a way we used to format data that is sent on the internet. Last, HTTP stands for hypertext transfer protocol and is how files are sent into the web. Also if we have an "s" at the end of https it means that the website is secured.
 ```
