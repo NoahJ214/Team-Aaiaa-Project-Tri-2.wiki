@@ -99,7 +99,7 @@ print(ranArray)
 
 **Blueprints**
 
-* A plan that is used to create a page 
+* Allows APIs to be created on a webpage without having having to set a route in a python file (main.py)
 ```
 nba_api = Blueprint('api', __name__,
                     url_prefix='/nba_api',
