@@ -107,9 +107,23 @@ print(ranArray)
 
 * A procedure/function is a piece of code that's purpose is to perform a task 
 
-OOP, Class, Attribute, Method, Object
+**OOP, Class, Attribute, Method, Object**
 
-CRUD
+* OOP is object oriented programming, which is a programming system that revolves around objects and data instead of functions/logic
+
+* A class is a group of one or more objects in OOP that are related
+
+* An attribute is a description/characteristic that is given to an object, used to sort or locate objects easier
+
+* A method is a part of an object that allows it to perform an action
+
+* An object is a variable that can contain data or perform a function
+
+
+**CRUD**
+
+* Create, read, update, delete, which are the 4 functions that are necessary for a database to run properly
+
 ```
 @app_crud.route('/')
 def crud():
@@ -169,4 +183,9 @@ def delete():
             po.delete()
     return redirect(url_for('crud.crud'))
 ```
-Sort, Search-Linear/Binary
+
+**Sort, Search-Linear/Binary**
+
+* Linear search is a search that scans the list in order until the element is found
+
+* Binary search continues to divide the list in half until the element is found
