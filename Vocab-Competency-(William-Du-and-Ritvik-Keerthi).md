@@ -281,7 +281,7 @@ def binary_search(arr, l, h, x):
     else:
         return -1
  
-arr = [ 17, 18, 26, 27, 40, 50 ]
+arr = [ 17, 18, 26, 27, 37, 40, 50 ]
 x = 10
  
 result = binary_search(arr, 0, len(arr)-1, x)
