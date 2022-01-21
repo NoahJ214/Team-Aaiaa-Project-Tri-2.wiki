@@ -12,6 +12,8 @@
 
 **Data, Data Abstraction**
 
+* Data is information that is stored on a computer 
+
 * Data abstraction is the process of hiding details of the data representation in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
 ```
 def converter():
@@ -44,6 +46,7 @@ print(converter())
 **Metadata**
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
+
 
 **Computer Network, Parallel/Distributed computing**
 
