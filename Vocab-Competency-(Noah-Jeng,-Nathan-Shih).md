@@ -100,6 +100,12 @@ print(ranArray)
 **Blueprints**
 
 * A plan that is used to create a page 
+```
+nba_api = Blueprint('api', __name__,
+                    url_prefix='/nba_api',
+                    template_folder='templates',
+                    static_folder='static', static_url_path='static/nba_api')
+```
 
 **MVC**
 
