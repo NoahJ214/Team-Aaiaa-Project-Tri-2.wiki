@@ -89,9 +89,13 @@ print(ranArray)
 
 **Web API, REST, FETCH, Async, Request, Response**
 
-* A web API is a way to access information and data from database, essentially allowing two applications to communicate with each other.
+* A web API is a way to access information and data from database, essentially allowing two applications to communicate with each other. API stands for Application Programming Interface
 
 * REST API, Representational state transfer API, an API that lets you request data and have it updated 
+
+* FETCH is the process of getting data from a database so that the program can utilize it
+
+* A request/response is a method that computers use to communicate with each other in a network, it sends messages between objects
 
 **Blueprints**
 
