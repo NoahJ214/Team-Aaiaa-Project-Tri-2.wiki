@@ -95,6 +95,8 @@ print(ranArray)
 
 * FETCH is the process of getting data from a database so that the program can utilize it
 
+* Async is a process that runs independently of other processes, instead of running off of other processes
+
 * A request/response is a method that computers use to communicate with each other in a network, it sends messages between objects
 
 **Blueprints**
