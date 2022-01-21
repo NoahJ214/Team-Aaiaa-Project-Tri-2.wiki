@@ -109,8 +109,7 @@ nba_api = Blueprint('api', __name__,
 
 **MVC**
 
-* Model View Controller, or MVC, shows the information that is obtained from the model, and the controller controls the data that passes through
-![MVC'](https://miro.medium.com/max/1200/0*Qf1s2lG86MjX-Zcv.jpg)
+* Model View Controller, a frame for developing user interfaces. Model code is informational code, view code is the code that the user interacts with, and controller controls what to do with the user input
 
 **Code Sequence, Procedures/Functions, Procedural Abstraction**
 
