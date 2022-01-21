@@ -63,7 +63,7 @@ aaiaa.crabdance.com
 ```
 **GET, POST**
 
-* GET is viewing data and not changing it, for example a static html page. POST is viewing data and changing it if the user decides to, like a search page that shows data based on user input.
+* Both GET and POST are request methods for HTTP. POST sends data to a server, GET requests data from a source.
 
 **Library, Dependencies, Import**
 
