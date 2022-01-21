@@ -51,7 +51,7 @@ print(converter())
 
 **Protocol, TCP/IP, HTTP**
 
-* A computer protocol is like a set of rules that is followed when transmitting data between computers. (Kind of like traffic laws)
+* A computer protocol is like a set of rules that is followed when transmitting data between computers. 
 
 * TCP: Transmission control protocol, checks if all of the data was transmitted properly 
 
