@@ -28,7 +28,7 @@ const BITS = '{{ BITS }}'; let max = '{{ MAX }}'; let MAX = parseInt(max, 10);
   }
 ```
 
-[Data, Data Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/search.html): Data Abstraction takes already existing data which is information for example an a database and abstracting it from there then putting it else where.
+[Data, Data Abstraction](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/blob/main/crud/templates/crud/search.html): Data Abstraction takes already existing data which is information that the computer stores and uses for example a database is abstracting it from there then putting it else where. It can also be used to reformat code by taking out parts to make it easier to see read and understand.
 ```
 # Search Form
 @app_crud.route('/search/')
@@ -61,7 +61,7 @@ url = 'http://file.api.com'
 files = {'media': open('blahblah.jpg', 'rb')}
 requests.post(url, files=files)
 ```
-[Metadata](): Metadata takes a set of already existing data and gives more information and data on that original piece of data.
+[Metadata](): Metadata takes a set of already existing data and gives more information and data on that original piece of data. An example of this could be clicking on properties of a file because it would show data like file size, type of file, when and where it was made which is data on that original file or data.
 ```
 pip install python3
 from importlib.metadata import version  
