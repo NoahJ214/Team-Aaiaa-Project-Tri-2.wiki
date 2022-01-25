@@ -47,7 +47,7 @@ def search_term():
     return response
 ```
 
-[Lossless/Lossy Compression](): Lossless compression means that the number of digital storage is reduced and the original data is reconstructed and Lossy compression has the same thing happen but just this time the data is not reconstructed.
+[Lossless/Lossy Compression](): Lossless compression means that the number of digital storage is reduced and the original data is reconstructed an example of this is online image compressors which make the file size smaller but keep the original size of the image and Lossy compression has the same thing happen but just this time the data is not reconstructed. An example for this would be the same thing but the image quality would also worsen.
 
 ![lmao'](https://vivadifferences.com/wp-content/uploads/2021/05/images-1.png)
 
@@ -255,7 +255,7 @@ def delete():
     return redirect(url_for('crud.crud'))
 ```
 
-[Sort, Search-Linear/Binary](): Search linear/binary is a method that is used to find something in a list. It looks from the middle to the end and can also sort the list.
+[Sort, Search-Linear/Binary](): Search linear/binary is a method that is used to find something in a list. It looks from the middle to the end and can also sort the list. Linear looks in a list until what you are looking for is found. Then Binary will divide until what you are looking for is found.
 ![lmao'](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)
 
 
