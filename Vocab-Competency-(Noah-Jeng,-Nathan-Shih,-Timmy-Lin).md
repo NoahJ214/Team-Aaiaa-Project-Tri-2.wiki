@@ -206,3 +206,13 @@ def delete():
 * Linear search is a search that scans the list in order until the element is found
 
 * Binary search continues to divide the list in half until the element is found
+
+```
+mid = (low + high)/2
+    if (x == arr[mid])
+        return mid
+    else if (x > arr[mid]) // x is on the right side
+        low = mid + 1
+    else                       // x is on the left side
+        high = mid - 1
+```
