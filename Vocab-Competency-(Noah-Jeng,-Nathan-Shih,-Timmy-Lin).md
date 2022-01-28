@@ -211,17 +211,16 @@ def delete():
 * Binary search continues to divide the list in half until the element is found
 
 ```
-def binarySearch(array, x, low, high):
+def binarySearch(array, target, low, high):
 
-    # Repeat until the pointers low and high meet each other
     while low <= high:
 
         mid = low + (high - low)//2
 
-        if array[mid] == x:
+        if array[mid] == target:
             return mid
 
-        elif array[mid] < x:
+        elif array[mid] < target:
             low = mid + 1
 
         else:
@@ -230,13 +229,14 @@ def binarySearch(array, x, low, high):
     return -1
 
 
-array = [3, 4, 5, 6, 7, 8, 9]
-x = 4
+epicArray = [3, 4, 5, 6, 7, 8, 9]
+target = 8
 
-result = binarySearch(array, x, 0, len(array)-1)
+result = binarySearch(epicArray, target, 0, len(epicArray)-1)
 
 if result != -1:
-    print("Element is present at index " + str(result))
+    print("Element has been found at index " + str(result))
 else:
     print("Not found")
+
 ```
