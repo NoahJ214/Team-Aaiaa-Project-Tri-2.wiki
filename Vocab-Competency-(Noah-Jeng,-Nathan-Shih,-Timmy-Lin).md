@@ -14,7 +14,7 @@
 
 * Data is information that is stored on a computer 
 
-* Data abstraction is the process of hiding details of the data representation in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
+* Data abstraction is the process of hiding details of the data in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
 ```
 def converter():
   user = input("Press 1 to convert to Canadian, press 2 to convert to yen, and press 3 to convert to euros: ")
