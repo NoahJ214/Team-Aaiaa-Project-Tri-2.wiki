@@ -240,3 +240,4 @@ else:
     print("Not found")
 
 ```
+[Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
