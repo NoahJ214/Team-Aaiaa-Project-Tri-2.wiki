@@ -8,7 +8,7 @@
 
 * A byte is the basic unit of information on a computer. It is equivalent to 8 bits
 
-* A nibble is 4 binary digits, or half of a byte
+* A nibble is 4 binary digits, or half of a byte. It is one hexadecimal digit.
 
 **Data, Data Abstraction**
 
