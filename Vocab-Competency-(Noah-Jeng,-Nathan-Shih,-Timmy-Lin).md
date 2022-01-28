@@ -92,6 +92,7 @@ def randArray():
 ranArray = randArray()
 print(ranArray)
 ```
+[Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
 
 **Web API, REST, FETCH, Async, Request, Response**
 
