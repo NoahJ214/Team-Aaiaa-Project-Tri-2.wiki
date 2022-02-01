@@ -142,6 +142,7 @@ nba_api = Blueprint('api', __name__,
 * A method is a part of an object that allows it to perform an action
 
 * An object is a variable that can contain data or perform a function
+![oop](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
 [EXAMPLE OF OBJECT ORIENTED PROGRAMMING](https://replit.com/@TankeeTort/Class#Main.java)
 
