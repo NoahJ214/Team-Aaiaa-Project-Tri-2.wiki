@@ -47,6 +47,8 @@ print(converter())
 
 * Lossy compression is the process of reducing the file size by losing data. Unlike lossless compression, when using a lossy compression algorithm on an image the file size is reduced at the expense of the quality. 
 
+![](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
+
 **Metadata**
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
