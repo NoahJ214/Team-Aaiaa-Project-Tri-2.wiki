@@ -246,3 +246,6 @@ else:
 
 ```
 [Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
+
+
+![binarysearch](https://miro.medium.com/max/533/0*D_qH3srKzfov43Yl)
