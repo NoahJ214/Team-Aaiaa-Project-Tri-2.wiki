@@ -51,6 +51,7 @@ print(converter())
 
 * Data about data. For example, metadata for an image file could be the resolution, file type, or dimensions. 
 
+![meta](https://uploads-ssl.webflow.com/6087db3cbaa248cd720ccdc5/614c46bdf145b3468601fc67_Illustration-What%20is%20metadata_%20(1).png)
 
 **Computer Network, Parallel/Distributed computing**
 
