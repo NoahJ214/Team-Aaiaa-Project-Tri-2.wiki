@@ -18,28 +18,6 @@
 * Data is information that is stored on a computer 
 
 * Data abstraction is the process of hiding details of the data in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
-```
-def converter():
-  user = input("Press 1 to convert to Canadian, press 2 to convert to yen, and press 3 to convert to euros: ")
-
-  if(user == "1"):
-    currency = int(input("Amount US dollars to Canadian: "))
-    convert = currency * 1.25
-    return(convert)
-  elif(user == "2"):
-    currency = int(input("Amount US dollars to yen: "))
-    convert = currency * 114.2
-    return(convert)
-  elif(user == "3"):
-    currency = int(input("Amount US dollars to euro: "))
-    convert = currency * 0.88
-    return(convert)
-  else:
-    converter()
-
-print(converter())
-```
-[Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
 
 **Lossless/Lossy Compression**
 
@@ -130,6 +108,28 @@ nba_api = Blueprint('api', __name__,
 * A code sequence is a list of steps in code that are performed in order 
 
 * A procedure/function is a piece of code that's purpose is to perform a task 
+```
+def converter():
+  user = input("Press 1 to convert to Canadian, press 2 to convert to yen, and press 3 to convert to euros: ")
+
+  if(user == "1"):
+    currency = int(input("Amount US dollars to Canadian: "))
+    convert = currency * 1.25
+    return(convert)
+  elif(user == "2"):
+    currency = int(input("Amount US dollars to yen: "))
+    convert = currency * 114.2
+    return(convert)
+  elif(user == "3"):
+    currency = int(input("Amount US dollars to euro: "))
+    convert = currency * 0.88
+    return(convert)
+  else:
+    converter()
+
+print(converter())
+```
+[Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
 
 **OOP, Class, Attribute, Method, Object**
 
