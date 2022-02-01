@@ -39,6 +39,7 @@ def converter():
 
 print(converter())
 ```
+[Run It](https://replit.com/@TankeeTort/Funny-Code-Code-Code-For-Mr-Mort#main.py)
 
 **Lossless/Lossy Compression**
 
