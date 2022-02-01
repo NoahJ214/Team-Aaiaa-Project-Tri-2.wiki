@@ -68,9 +68,6 @@ print(converter())
 * IP: Internet protocol, works with TCP to make sure data is formatted and transmitted correctly
 
 * HTTP: Hypertext transfer protocol, how files are sent to the internet. 
-
-![](https://static.thegeekstuff.com/wp-content/uploads/2011/10/tcp-ip.png)
-
 ```
 aaiaa.crabdance.com
 ```
@@ -212,6 +209,7 @@ def delete():
             po.delete()
     return redirect(url_for('crud.crud'))
 ```
+![binarysearch](https://i0.wp.com/codingqueue.com/wp-content/uploads/2021/03/a3exuz06e9h212pandfr.jpg?fit=1000%2C420&ssl=1)
 
 **Sort, Search-Linear/Binary**
 
