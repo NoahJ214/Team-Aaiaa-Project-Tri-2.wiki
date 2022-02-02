@@ -66,6 +66,9 @@ aaiaa.crabdance.com
 * Dependencies are code that depends on the imported source in order to work
 
 * Import is the process of bringing in external sources to your code
+
+![libr](https://citrusbug.com/storage/uploads/blog/Python%20Libraries/Top-Python-Libraries.jpg)
+
 ```
 import random
 
