@@ -18,6 +18,7 @@
 * Data is information that is stored on a computer 
 
 * Data abstraction is the process of hiding details of the data in order to make the data easier to work with. One example would be converting binary to hexadecimal. We can change 4 digits of binary to one hexadecimal digit, therefore simplifying and abstracting the data.
+
 ![abst](https://sites.google.com/a/iharrow.org.uk/compsci/_/rsrc/1439757681618/1-1-data-representation/1-1-2-hexadecimal/3-uses-of-hex-html-mac-debugging/stdcolors.png?height=262&width=320)
 
 **Lossless/Lossy Compression**
