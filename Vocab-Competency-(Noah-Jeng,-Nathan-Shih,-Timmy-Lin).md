@@ -86,6 +86,8 @@ print(ranArray)
 
 * A web API is a way to access information and data from database, essentially allowing two applications to communicate with each other. API stands for Application Programming Interface
 
+![](https://media.geeksforgeeks.org/wp-content/uploads/20200517143318/WebAPI.jpg)
+
 * REST API, Representational state transfer API, an API that lets you request data and have it updated 
 
 * FETCH is the process of getting data from a database so that the program can utilize it
