@@ -41,9 +41,9 @@
 
 * A computer protocol is like a set of rules that is followed when transmitting data between computers. 
 
-* TCP: Transmission control protocol, checks if all of the data was transmitted properly 
+* TCP: Transmission control protocol, manages the breaking down of data and reassembling at the destination 
 
-* IP: Internet protocol, works with TCP to make sure data is formatted and transmitted correctly
+* IP: Internet protocol, works with TCP to route each piece of data to make sure that it reaches the right destination
 
 * HTTP: Hypertext transfer protocol, how files are sent to the internet. 
 ```
