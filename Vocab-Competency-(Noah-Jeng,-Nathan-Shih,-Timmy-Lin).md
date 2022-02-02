@@ -1,3 +1,5 @@
+![](https://upload.wikimedia.org/wikipedia/en/3/3c/George_Floyd_neck_knelt_on_by_police_officer.png)
+
 **Binary/Hexadecimal, Bit, Nibble, Byte**
 
 * Binary is a system that computers use to operate. It uses zeros and ones in order to store data. Multiple digits of binary can be used to represent larger numbers and perform operations. It uses powers of 2 in order to represent these numbers. For example, the number 10 can be represented in binary by the value 1010, since it is 2^3+2^1, since those are the "true" values.
