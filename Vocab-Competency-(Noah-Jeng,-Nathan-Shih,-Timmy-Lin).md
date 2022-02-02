@@ -17,7 +17,7 @@
 
 * Data is information that is stored on a computer 
 
-* Data abstraction is the process of hiding details of the data in order to make the data easier to work with. One real life example would be the accessing the internet. In order to access the internet on a computer, all you have to do is click the web browser icon, and you don't have to know how the code and computer process of accessing the internet works. 
+* Data abstraction is the process of hiding details of the data in order to make the data easier to work with. One example would be converting binary to hexadecimal. We can change 4 digits of binary to one hexadecimal digit, therefore simplifying and abstracting the data.
 
 **Lossless/Lossy Compression**
 
