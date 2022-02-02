@@ -39,6 +39,8 @@
 
 * A computer network is the connection of multiple computers in order to share data with each other. Parallel computing is splitting up a task into smaller pieces and running the pieces at the same time on separate computers. Distributed computing is the system in which parts of a software are shared among multiple computers. 
 
+![parallel](https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png)
+
 **Protocol, TCP/IP, HTTP**
 
 * A computer protocol is like a set of rules that is followed when transmitting data between computers. 
