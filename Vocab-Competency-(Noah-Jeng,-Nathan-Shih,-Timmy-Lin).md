@@ -1,4 +1,3 @@
-![](https://upload.wikimedia.org/wikipedia/en/3/3c/George_Floyd_neck_knelt_on_by_police_officer.png)
 
 **Binary/Hexadecimal, Bit, Nibble, Byte**
 
