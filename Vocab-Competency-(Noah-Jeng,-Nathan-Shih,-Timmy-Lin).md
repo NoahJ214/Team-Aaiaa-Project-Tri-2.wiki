@@ -53,6 +53,9 @@
 ```
 aaiaa.crabdance.com
 ```
+
+![](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-how_http_works_mobile.png)
+
 **GET, POST**
 
 * Both GET and POST are request methods for HTTP. POST sends data to a server, GET requests data from a source.
