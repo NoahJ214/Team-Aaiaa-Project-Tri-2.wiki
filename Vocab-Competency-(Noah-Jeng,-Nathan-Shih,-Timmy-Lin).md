@@ -91,6 +91,8 @@ print(ranArray)
 * REST API, Representational state transfer API, an API that lets you request data and have it updated 
 
 * FETCH is the process of getting data from a database so that the program can utilize it
+![fetch](https://iq.opengenus.org/content/images/2019/09/Untitled-1-.png)
+
 
 * Async is a process that runs independently of other processes, instead of running off of other processes
 
