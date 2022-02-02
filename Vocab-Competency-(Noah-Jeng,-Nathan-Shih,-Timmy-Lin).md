@@ -55,6 +55,8 @@ aaiaa.crabdance.com
 
 * Both GET and POST are request methods for HTTP. POST sends data to a server, GET requests data from a source.
 
+![](https://s3-us-west-2.amazonaws.com/assertible/blog/swagger-petstore-endpoint-methods.png)
+
 **Library, Dependencies, Import**
 
 * A library is a collection of prewritten code that can help perform tasks when coding.
