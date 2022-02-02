@@ -96,6 +96,8 @@ print(ranArray)
 
 * Async is a process that runs independently of other processes, instead of running off of other processes
 
+![](https://miro.medium.com/max/587/1*Y41dOkntUbR3I4UCJBx9Xg.png)
+
 * A request/response is a method that computers use to communicate with each other in a network, it sends messages between objects
 
 **Blueprints**
@@ -224,8 +226,6 @@ def delete():
 **Sort, Search-Linear/Binary**
 
 * Linear search is a search that scans the list in order until the element is found
-
-![linear](https://miro.medium.com/freeze/max/570/1*QlhHM_8r-AUnY6I2nyKHnA.gif)
 
 * Binary search continues to divide the list in half until the element is found
 
