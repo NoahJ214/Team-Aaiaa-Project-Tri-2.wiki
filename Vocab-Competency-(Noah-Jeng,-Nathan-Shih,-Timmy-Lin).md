@@ -225,6 +225,8 @@ def delete():
 
 * Linear search is a search that scans the list in order until the element is found
 
+![linear](https://miro.medium.com/freeze/max/570/1*QlhHM_8r-AUnY6I2nyKHnA.gif)
+
 * Binary search continues to divide the list in half until the element is found
 
 ```
