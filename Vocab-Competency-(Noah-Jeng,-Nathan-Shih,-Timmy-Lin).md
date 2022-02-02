@@ -45,6 +45,8 @@
 
 * IP: Internet protocol, works with TCP to route each piece of data to make sure that it reaches the right destination
 
+![](https://sourcedaddy.com/windows-xp/images/uti1.gif)
+
 * HTTP: Hypertext transfer protocol, how files are sent to the internet. 
 ```
 aaiaa.crabdance.com
