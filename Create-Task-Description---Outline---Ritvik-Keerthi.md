@@ -3,7 +3,7 @@ Submit one PDF file that contains all of your program code (including
 comments). Include comments or acknowledgments for any part of the
 submitted program code that has been written by someone other than you
 and/or your collaborative partner(s).
-]
+
 
 IMPORTANT:
 If the programming environment allows you to include comments, this is the
