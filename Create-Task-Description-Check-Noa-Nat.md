@@ -37,3 +37,4 @@ program functionality
 
 * Textual output that displays the required final grade percentage after the user inputs their values and clicks enter.**
 
+Connection to PBL: Since student athletes have to have a minimum grade requirement in order to compete in their sports, we will implement our grade calculator to give students an idea of what grade they need on the final in order to meet the minimum requirements for playing their sports. 
