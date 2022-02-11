@@ -4,7 +4,7 @@ The user (including user actions that trigger events): When the user types in a 
 Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose: I plan on adding a dictionary that has a list of the team and inside the list of the teams we have a list of the players.
 
 
-One or more parameters: Define variables for example x,y and setting x and y to a player for example x can be player 1 and y can be player 2.
+One or more parameters: Define variables for example x,y and setting x and y to a player for example x can be player 1 and y can be player 2. Then it can reach out to an api for that player and get info back.
 
 
 Calls to your student-developed procedure: If you type in a team the it will call back to the list and return something if what the user is looking for is found. 
