@@ -10,8 +10,6 @@ One or more parameters: by defining variables for example x,y and setting x and 
 Calls to your student-developed procedure: If you type in a team the it will call back to the list and return something if what the user is looking for is found. 
 
 
-Instructions for output (tactile, audible, visual, or textual) based on input and program functionality:
-
 ```
 
 <!-- Load icon library -->
