@@ -1,38 +1,55 @@
-Create Task Guidelines
------------------------------------------------------
-
-1) Program Code (PDF)
-
-a) Instructions for input from one of the following:
-- the user
-- a device
-- an online data stream
-- a file
-
-The user input would be inputting a team into the search bar and the list of players for the team that was inputted would be displayed.
+The user (including user actions that trigger events): When the user types in a sports team the list of players for that team will show up.
 
 
-b) Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose.
-
-I plan on using a dictionary as my list you can think about it as folders inside the folder named for example Cowboys it would have a list of the team players.
+Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose: I plan on adding a dictionary that has a list of the team and inside the list of the teams we have a list of the players.
 
 
-c) At least one procedure that contributes to the program’s intended purpose,
-where you have defined:
-- the procedure’s name
-- the return type (if necessary)
-- one or more parameters 
-
-I can have a return type of if someone is found in the dictionary it will return an answer but if it not found it will return something saying how the team is not found.
+One or more parameters: by defining variables for example x,y and setting x and y to a player for example x can be player 1 and y can be player 2.
 
 
-d) An algorithm that includes sequencing, selection, and iteration that is in the
-body of the selected procedure
+Calls to your student-developed procedure: If you type in a team the it will call back to the list and return something if what the user is looking for is found. 
 
 
-e) Calls to your student-developed procedure
+Instructions for output (tactile, audible, visual, or textual) based on input and program functionality:
+
+```
+
+<!-- Load icon library -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- The form -->
+<form class="example">
+    <input type="text" id = "form" placeholder="Search.." name="search">
+
+    <button onclick="myFunction()" type="submit"><i class="fa fa-search"></i>
+    </button>
+</form>
+<script>
+
+    var dict={
+
+        "Cowboys":["player 1 ","player 2 ", "player 3 ", "player 4 "],
+        "Chargers":["player 1 ","player 2 ", "player 3 ", "player 4 "],
 
 
-f) Instructions for output (tactile, audible, visual, or textual) based on input and
-program functionality
 
+    };
+
+    function myFunction() {
+
+        let sportsTeam = document.getElementById('form').value;
+        let players = dict[sportsTeam];
+
+        if (sportsTeam in dict) {
+            document.write(players);
+        }
+        else {
+            alert("No such team exists, please search again");
+        }
+
+
+    }
+
+</script>
+
+```
