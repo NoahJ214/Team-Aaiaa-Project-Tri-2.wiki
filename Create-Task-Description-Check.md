@@ -35,5 +35,5 @@ We will call our procedure after receiving user inputs to make the calculations.
 □ Instructions for output (tactile, audible, visual, or textual) based on input and
 program functionality
 
-Textual output that displays the required final grade percentage after the user inputs their values and clicks enter.
+**Textual output that displays the required final grade percentage after the user inputs their values and clicks enter.**
 
