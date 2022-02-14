@@ -13,6 +13,129 @@ Possible brainstorming for this idea could be using user input (the user), in a 
 
 
 b) Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program's purpose
+```
+const questions = [
+            {
+                question: "How many NBA championships have the Lakers won?",
+                A: "17 chips",
+                B: "7 chips",
+                C: "25 chips",
+                D: "33 chips",
+                Answer: "A"
+            },
+
+            {
+                question: "How many seasons has Tom Brady played in the NFL?",
+                A: "10 seasons",
+                B: "20 seasons",
+                C: "17 seasons",
+                D: "19 seasons",
+                Answer: "B"
+            },
+
+            {
+                question: "Who has the fastest serve in Tennis?",
+                A: "Nathan Shih",
+                B: "Rafael Nadal",
+                C: "Roger Federer",
+                D: "Sam Groth",
+                Answer: "D"
+            },
+
+            {
+                question: "Who is the best Golf player below?",
+                A: "Tyreek Hill",
+                B: "Tiger Woods",
+                C: "Jeremy Lin",
+                D: "Fernando Tatis Jr",
+                Answer: "B"
+            },
+
+            {
+                question: "How long is an NBA game, without overtimes?",
+                A: "49 minutes",
+                B: "47 minutes",
+                C: "50 minutes",
+                D: "48 minutes",
+                Answer: "D"
+            },
+
+            {
+                question: "How many people watched the Super Bowl last year {2021}?",
+                A: "67 million",
+                B: "252 million",
+                C: "96 million",
+                D: "87 million",
+                Answer: "C"
+            },
+
+            {
+                question: "Which team finished at the top of the NFC in the 2021-2022 season?",
+                A: "Arizona Cardinals",
+                B: "Dallas Cowboys",
+                C: "Green Bay Packers",
+                D: "Brooklyn Nets",
+                Answer: "C"
+            },
+
+            {
+                question: "How many points is a field goal worth in American football?",
+                A: "3",
+                B: "4",
+                C: "1",
+                D: "67",
+                Answer: "A"
+            },
+
+            {
+                question: "In American football, how many minutes is a quarter?",
+                A: "16",
+                B: "23",
+                C: "7",
+                D: "15",
+                Answer: "D"
+            },
+
+            {
+                question: "How many basketball teams are there in the NBA?",
+                A: "23",
+                B: "32",
+                C: "31",
+                D: "30",
+                Answer: "D"
+            },
+
+            {
+                question: "Where are the Knicks located?",
+                A: "New York",
+                B: "California",
+                C: "New Jersey",
+                D: "Los Angeles",
+                Answer: "A"
+            },
+
+
+            {
+                question: "Who was the NBA MVP in 2020?",
+                A: "Giannis Antetokounmpo",
+                B: "LeBron James",
+                C: "Kevin Durant",
+                D: "Kyrie Irving",
+                Answer: "A"
+            },
+
+            {
+                question: "Which of the following is a tennis player?",
+                A: "Roger Federer",
+                B: "LeBron James",
+                C: "Leonard Fournette",
+                D: "Tom Brady",
+                Answer: "A"
+            }
+
+        ]
+
+```
 
 Possible brainstorming for this idea could be using the list of questions, in the sports quiz already implemented on our PBL. More questions could be added, thus expanding the project and meeting this requirement pretty directly.
 
