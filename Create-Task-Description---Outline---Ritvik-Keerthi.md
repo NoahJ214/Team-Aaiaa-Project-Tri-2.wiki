@@ -9,6 +9,11 @@ a) Instructions for input from one of the following:
 - an online data stream
 - a file
 
+```
+<div class="next-button-container">
+            <button onclick="NextQ()">Next Question</button>
+        </div>
+```
 Possible brainstorming for this idea could be using user input (the user), in a sports quiz, as implemented on our PBL project. I would take user input when the user clicks on the quiz answer, which specifically meets this requirement. Another alternative to this would be implementing an upload tool in which the user adds a file to the site, and it uploads.
 
 
