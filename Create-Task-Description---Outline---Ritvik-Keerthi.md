@@ -197,7 +197,7 @@ function checkForAnswer() {
         }
 ```
 e) Calls to your student-developed procedure
-``
+```
 function NextQ() {
             checkForAnswer() //check if player picked right or wrong option
             unCheckRadioButtons()
