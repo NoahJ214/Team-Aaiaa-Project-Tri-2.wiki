@@ -4,10 +4,18 @@ The user (including user actions that trigger events): When the user types in a 
 Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose: I plan on adding a dictionary that has a list of the team and inside the list of the teams we have a list of the players.
 
 
-One or more parameters: Define variables for example x,y and setting x and y to a player for example x can be player 1 and y can be player 2. Then it can reach out to an api for that player and get info back.
+One or more parameters: There will be three parameters one that the user inputs, one that finds that they are looking for, and list of players.
 
 
-Calls to your student-developed procedure: If you type in a team the it will call back to the list and return something if what the user is looking for is found. 
+An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure: There will be an algorithm that will make the page run without having an error. For example if the team is not found it will say "No such team exists, please search again" and also a button that clears everything so the user can search it again.
+
+
+Calls to your student-developed procedure. It will call back the the team inputted by the user.
+
+
+Instructions for output (tactile, audible, visual, or textual) based on input and program functionality: There will be a textual output for the teams roster.
+
+
 
 
 ```
