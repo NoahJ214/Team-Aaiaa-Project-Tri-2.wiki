@@ -31,7 +31,47 @@ e) Calls to your student-developed procedure
 
 This should be pretty easy, just utilize the function that I've already created in the code so that the program actually produces.
 
+```
+function checkForAnswer() {
+            const currentQuestion = shuffledQ[indexNumber]
+            const currentQuestionAnswer = currentQuestion.Answer
+            const options = document.getElementsByName("option");
+            let Answer = null
 
+            options.forEach((option) => {
+                if (option.value === currentQuestionAnswer) {
+                    Answer = option.labels[0].id
+                }
+            })
+
+            if (options[0].checked === false && options[1].checked === false && options[2].checked === false && options[3].checked == false) {
+                document.getElementById('option-modal').style.display = "flex"
+            }
+
+            options.forEach((option) => {
+                if (option.checked === true && option.value === currentQuestionAnswer) {
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    score++
+                    indexNumber++
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+
+                else if (option.checked && option.value !== currentQuestionAnswer) {
+                    const wrongLabelId = option.labels[0].id
+                    document.getElementById(wrongLabelId).style.backgroundColor = "red"
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    wrongAttempt++ //adds 1 to wrong attempts
+                    indexNumber++
+                    //set to delay question number till when next question loads
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+            })
+        }
+```
 2) Video (independent)
 
 Submit one video file that demonstrates the running of your program as described below. Your video must demonstrate your program running, including
