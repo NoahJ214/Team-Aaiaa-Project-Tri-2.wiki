@@ -155,10 +155,6 @@ d) An algorithm that includes sequencing, selection, and iteration that is in th
 
 Possible brainstorming for this idea would be the quiz, which would have a proper code sequence, and functions that include if statements and for loops, properly meeting these requirements.
 
-e) Calls to your student-developed procedure
-
-This should be pretty easy, just utilize the function that I've already created in the code so that the program actually produces.
-
 ```
 function checkForAnswer() {
             const currentQuestion = shuffledQ[indexNumber]
@@ -200,6 +196,15 @@ function checkForAnswer() {
             })
         }
 ```
+e) Calls to your student-developed procedure
+``
+function NextQ() {
+            checkForAnswer() //check if player picked right or wrong option
+            unCheckRadioButtons()
+```
+This should be pretty easy, just utilize the function that I've already created in the code so that the program actually produces.
+
+
 2) Video (independent)
 
 Submit one video file that demonstrates the running of your program as described below. Your video must demonstrate your program running, including
