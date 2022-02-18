@@ -1,7 +1,7 @@
 5.1 Beneficial and Harmful Effects
 * Accelerometer:
-* * Automobile industry drove price down
-* * * Used for airbag deployment and lateral movement detection
+ * Automobile industry drove price down
+  * Used for airbag deployment and lateral movement detection
 * Quadcopter “brain”
 * Multirotor
 * * Benefit - deliveries, finding lost people, aerial photography
