@@ -1,11 +1,11 @@
 5.1 Beneficial and Harmful Effects
-> Accelerometer:
-> > Automobile industry drove price down
-Used for airbag deployment and lateral movement detection
-Quadcopter “brain”
-Multirotor
-Benefit - deliveries, finding lost people, aerial photography
-Harmful - flying in unregulated zones is illegal and dangerous
+* Accelerometer:
+* * Automobile industry drove price down
+* * * Used for airbag deployment and lateral movement detection
+* Quadcopter “brain”
+* Multirotor
+* * Benefit - deliveries, finding lost people, aerial photography
+* * Harmful - flying in unregulated zones is illegal and dangerous
 Wii controller
 Benefit - gets people active with videogames
 Harmful - Broken TV’s and injuries
