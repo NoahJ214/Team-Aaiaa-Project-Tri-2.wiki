@@ -1,1 +1,0 @@
-[Wiki/Jekyll page with design ideas and usage](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/wiki/Create-Task-Description---Outline---Ritvik-Keerthi)
