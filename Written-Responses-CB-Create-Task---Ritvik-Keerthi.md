@@ -318,3 +318,17 @@ options.forEach((option) => {
             })
         }
 ```
+ii. Describes what condition(s) is being tested by each call to the
+procedure
+
+Condition(s) tested by the first call: Answer is correct by user input (true condition)
+
+Condition(s) tested by the second call: If answer is not correct by user input (false condition)
+
+
+iii. Identifies the result of each call
+
+Result of the first call: Score variable increases, index number increases, moves onto next question
+
+Result of the second call: Score variable stays the same, index number increases, question number increases, wrong attempt variable increases
+---------------------------------------------------------------
