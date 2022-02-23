@@ -185,9 +185,12 @@ Approx. 200 words (for all subparts of 3c combined, exclusive of program code)
 
 i. The first program code segment must be a student-developed
 procedure that:
+
 □ Defines the procedure’s name and return type (if necessary)
+
 □ Contains and uses one or more parameters that have an effect
 on the functionality of the procedure
+
 □ Implements an algorithm that includes sequencing, selection,
 and iteration 
 ```
@@ -247,7 +250,7 @@ ii. The second program code segment must show where your
 student-developed procedure is being called in your program.
 ```
 function NextQ() {
-            checkForAnswer() //check if player picked right or wrong option
+            checkForAnswer()
             unCheckRadioButtons()
             setTimeout(() => {
                 if (indexNumber <= 9) {
