@@ -155,3 +155,29 @@ const questions = [
 
 ```
 
+ii. The second program code segment must show the data in the
+same list being used, such as creating new data from the existing
+data or accessing multiple elements in the list, as part of fulfilling
+the program’s purpose. 
+- In this code segment, the questions are being shuffled in random order, as there are > 10 questions in the constant. Only 10 questions are used (randomnly) for this program at once. 
+```
+let shuffledQ = []
+
+        function handleQuestions() {
+            while (shuffledQ.length <= 9) {
+                const random = questions[Math.floor(Math.random() * questions.length)]
+                if (!shuffledQ.includes(random)) {
+                    shuffledQ.push(random)
+                }
+            }
+        }
+```
+
+iii. Identifies the name of the list being used in this response.
+- The list name being used in this response is titled "questions"
+
+iv. Describes what the data contained in the list represent in your program.
+- The data contained in the list represents the question bank that can be prompted to the user in order for them to answer. 
+
+v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list. 
+- This program would not be able to be written without this list, as a quiz always requires a question and an answer. The only other way to do this would be to manually write out every question with every possible answer, which proves to be extremely inefficient. Overall, this list is necessary for the program to be functioning, making it an integral part of the code. 
