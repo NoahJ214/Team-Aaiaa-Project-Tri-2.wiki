@@ -272,3 +272,49 @@ iv. Explains in detailed steps how the algorithm implemented in the
 identified procedure works. Your explanation must be detailed
 enough for someone else to recreate it.
 - In this particular algorithm of checking the answer, variables are created to store the currentquestion and the answer to that currentquestion, as well as a variable for the answer options. To begin, the answer starts off at null, but changes depending on the variable option, or what the user inputs. For the correct option, the score value goes up by 1, the index value goes up by 1, and the question number goes up by 1. Otherwise, if a wrong option is inputted, the score does not increase, the index number goes up by 1, and the wrong attempt constant goes up by 1, as well as the question number. This function is now called in the NextQ function in which the user is directed to the next question, and the process starts all over again. 
+
+-----------------------------------------------------------------------
+3d. Provide a written response that does all three of the following:
+Approx 200 words (for all subparts of 3d combined)
+
+i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
+
+First call: In the checkAnswer procedure, if the option variable gets an argument with the correct answer, it will increase the score and go onto the next question. 
+```
+options.forEach((option) => {
+                if (option.value === currentQuestionAnswer) {
+                    Answer = option.labels[0].id
+                }
+            })
+
+            if (options[0].checked === false && options[1].checked === false && options[2].checked === false && options[3].checked == false) {
+                document.getElementById('option-modal').style.display = "flex"
+            }
+```
+
+Second call: In the checkAnswer procedure, if the option variable gets an argument with the wrong answer, it will not change the score, but goes onto the next question. 
+```
+options.forEach((option) => {
+                if (option.checked === true && option.value === currentQuestionAnswer) {
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    score++
+                    indexNumber++
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+
+                else if (option.checked && option.value !== currentQuestionAnswer) {
+                    const wrongLabelId = option.labels[0].id
+                    document.getElementById(wrongLabelId).style.backgroundColor = "red"
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    wrongAttempt++ //adds 1 to wrong attempts
+                    indexNumber++
+                    //set to delay question number till when next question loads
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+            })
+        }
+```
