@@ -331,4 +331,6 @@ iii. Identifies the result of each call
 Result of the first call: Score variable increases, index number increases, moves onto next question
 
 Result of the second call: Score variable stays the same, index number increases, question number increases, wrong attempt variable increases
+
 ---------------------------------------------------------------
+END OF WRITTEN RESPONSES
