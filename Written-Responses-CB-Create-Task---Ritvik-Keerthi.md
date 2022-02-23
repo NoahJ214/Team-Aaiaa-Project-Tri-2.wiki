@@ -6,7 +6,7 @@ is not included in the word count). Collaboration is not allowed on the written
 responses. Instructions for submitting your written responses are available on
 the AP Computer Science Principles Exam Page on AP Central.
 
-
+-
 3a. Provide a written response that does all three of the following:
 Approx. 150 words (for all subparts of 3a combined)
 
@@ -21,7 +21,7 @@ iii. Describes the input and output of the program demonstrated in
 the video
 - The input would be when the user clicks on a specific answer choice, with there being 4 options. The output would be the score, grade, and message that the user receives after the completion of the quiz. 
 
-
+-
 3b. Capture and paste two program code segments you developed during
 the administration of this task that contain a list (or other collection
 type) being used to manage complexity in your program.
