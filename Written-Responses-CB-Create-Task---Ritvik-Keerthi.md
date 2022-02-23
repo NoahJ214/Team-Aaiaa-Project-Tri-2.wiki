@@ -22,10 +22,7 @@ the video
 - The input would be when the user clicks on a specific answer choice, with there being 4 options. The output would be the score, grade, and message that the user receives after the completion of the quiz. 
 
 ----------------------------------------------------------------------
-3b. Capture and paste two program code segments you developed during
-the administration of this task that contain a list (or other collection
-type) being used to manage complexity in your program.
-Approx. 200 words (for all subparts of 3b combined, exclusive of
+3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program. Approx. 200 words (for all subparts of 3b combined, exclusive of
 program code)
 
 i. The first program code segment must show how data have been
@@ -181,3 +178,85 @@ iv. Describes what the data contained in the list represent in your program.
 
 v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list. 
 - This program would not be able to be written without this list, as a quiz always requires a question and an answer. The only other way to do this would be to manually write out every question with every possible answer, which proves to be extremely inefficient. Overall, this list is necessary for the program to be functioning, making it an integral part of the code. 
+
+-----------------------------------------------------------------------
+3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure. 
+Approx. 200 words (for all subparts of 3c combined, exclusive of program code)
+
+i. The first program code segment must be a student-developed
+procedure that:
+□ Defines the procedure’s name and return type (if necessary)
+□ Contains and uses one or more parameters that have an effect
+on the functionality of the procedure
+□ Implements an algorithm that includes sequencing, selection,
+and iteration 
+```
+function NextQuestion(index) {
+            handleQuestions()
+            const currentQuestion = shuffledQ[index]
+            document.getElementById("QNum").innerHTML = questionNumber
+            document.getElementById("current-score").innerHTML = score
+            document.getElementById("display-question").innerHTML = currentQuestion.question;
+            document.getElementById("option-1").innerHTML = currentQuestion.A;
+            document.getElementById("option-2").innerHTML = currentQuestion.B;
+            document.getElementById("option-3").innerHTML = currentQuestion.C;
+            document.getElementById("option-4").innerHTML = currentQuestion.D;
+
+        }
+function checkForAnswer() {
+            const currentQuestion = shuffledQ[indexNumber]
+            const currentQuestionAnswer = currentQuestion.Answer
+            const options = document.getElementsByName("option");
+            let Answer = null
+
+            options.forEach((option) => {
+                if (option.value === currentQuestionAnswer) {
+                    Answer = option.labels[0].id
+                }
+            })
+
+            if (options[0].checked === false && options[1].checked === false && options[2].checked === false && options[3].checked == false) {
+                document.getElementById('option-modal').style.display = "flex"
+            }
+
+            options.forEach((option) => {
+                if (option.checked === true && option.value === currentQuestionAnswer) {
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    score++
+                    indexNumber++
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+
+                else if (option.checked && option.value !== currentQuestionAnswer) {
+                    const wrongLabelId = option.labels[0].id
+                    document.getElementById(wrongLabelId).style.backgroundColor = "red"
+                    document.getElementById(Answer).style.backgroundColor = "green"
+                    wrongAttempt++
+                    indexNumber++
+                    setTimeout(() => {
+                        questionNumber++
+                    }, 1000)
+                }
+            })
+        }
+```
+
+ii. The second program code segment must show where your
+student-developed procedure is being called in your program.
+```
+function NextQ() {
+            checkForAnswer() //check if player picked right or wrong option
+            unCheckRadioButtons()
+            setTimeout(() => {
+                if (indexNumber <= 9) {
+                    NextQuestion(indexNumber)
+                }
+                else {
+                    EndGame()
+                }
+                resetBackground()
+            }, 1000);
+        }
+```
