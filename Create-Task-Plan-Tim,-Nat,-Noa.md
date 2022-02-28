@@ -1,5 +1,3 @@
-
-
 Create Task Plan: Sports Team Logo Guesser Game
 
 □ Instructions for input from one of the following: ◆ the user (including user actions that trigger events) ◆ a device ◆ an online data stream ◆ a file
