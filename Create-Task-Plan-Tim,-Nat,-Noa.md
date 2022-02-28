@@ -2,7 +2,7 @@ Create Task Plan: Sports Team Logo Guesser Game
 
 □ Instructions for input from one of the following: ◆ the user (including user actions that trigger events) ◆ a device ◆ an online data stream ◆ a file
 
-I will include toggle options to decide which sport(s) the logos will show up from and an input box for answers as to which team's logo it is.
+We will include toggle options to decide which sport(s) the logos will show up from and an input box for answers as to which team's logo it is.
 
 □ Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose
 
