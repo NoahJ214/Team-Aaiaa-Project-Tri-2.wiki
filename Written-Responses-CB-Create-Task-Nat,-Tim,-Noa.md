@@ -104,69 +104,41 @@ function populate() {
             showProgress();
         }
     };
+
+    function showProgress() {
+        var currentQuestionNumber = quiz.questionIndex + 1;
+        var element = document.getElementById("progress");
+        element.innerHTML = "Question " + currentQuestionNumber + " of " + quiz.questions.length;
+    };
+
+    function showScores() {
+        var gameOverHTML = "<h1>Result</h1>";
+        gameOverHTML += "<h2 id='score'> Your score: " + quiz.score + "</h2>";
+        var element = document.getElementById("quiz");
+        element.innerHTML = gameOverHTML;
+    };
 ```
 
 ii. The second program code segment must show where your
 student-developed procedure is being called in your program.
 ```
-    function shuffleArray(array) {
-        for (var i = array.length - 1; i > 0; i--) {
-            var j = Math.floor(Math.random() * (i + 1));
-            var temp = array[i];
-            array[i] = array[j];
-            array[j] = temp;
+    function guess(id, guess) {
+        var button = document.getElementById(id);
+        button.onclick = function() {
+            quiz.guess(guess);
+            populate();
         }
-    }
-    shuffleArray(questions)
-
-    function Question(text, choices, answer) {
-        this.text = text;
-        this.choices = choices;
-        this.answer = answer;
-    }
-
-    Question.prototype.isCorrectAnswer = function(choice) {
-        return this.answer === choice;
-    }
-
-
-    function Quiz(questions) {
-        this.score = 0;
-        this.questions = questions;
-        this.questionIndex = 0;
-    }
-
-    Quiz.prototype.getQuestionIndex = function() {
-        return this.questions[this.questionIndex];
-    }
-
-    Quiz.prototype.guess = function(answer) {
-        if (this.getQuestionIndex().isCorrectAnswer(answer)) {
-            this.score++;
-        }
-
-        this.questionIndex++;
-    }
-
-    Quiz.prototype.isEnded = function() {
-        return this.questionIndex === this.questions.length;
-    }
-
-    // creating the quiz
-    var quiz = new Quiz(questions);
-
-    // displaying the quiz
-    populate();
+    };
 ```
 
 iii. Describes in general what the identified procedure does and how it
 contributes to the overall functionality of the program
-- There are two separate procedures in this code segment, however, both of them are utilized together. In the first procedure, the function moves to the next Question given the answer choice, using document.getElementById, taking the paramater of index. In the second procedure, iteration, sequencing, and selection are used with the foreach loops, if statements, and code sequence. This procedure in particular checks if the user has inputted a correct answer and redirects them to the proper prompt. 
+- There are three functions shown in this first procedure which all work together, the very first function "populate" calling the next two functions. In the populate function, the procedure first uses an if statement to check if the quiz has been completed and if it has, it will call the function "showScores()". This function will then display the score that the user has achieved. If the quiz is not finished however, the procedure gets the next question and uses a for loop to loop through the possible answers and display them in the form of a button. Then, it calls the "showProgress()" function which displays which question the user is on. In the second procedure, the function guess takes in two parameters, id and guess. It then assigns button to that id and then makes it an option that the user can click. It lastly calls "populate()" which begins the quiz process. 
 
 iv. Explains in detailed steps how the algorithm implemented in the
 identified procedure works. Your explanation must be detailed
 enough for someone else to recreate it.
-- In this particular algorithm of checking the answer, variables are created to store the currentquestion and the answer to that currentquestion, as well as a variable for the answer options. To begin, the answer starts off at null, but changes depending on the variable option, or what the user inputs. For the correct option, the score value goes up by 1, the index value goes up by 1, and the question number goes up by 1. Otherwise, if a wrong option is inputted, the score does not increase, the index number goes up by 1, and the wrong attempt constant goes up by 1, as well as the question number. This function is now called in the NextQ function in which the user is directed to the next question, and the process starts all over again. 
+- In this particular algorithm, an if statement is used to check whether or not the quiz has ended or not. This is done by calling another function, isEnded() which checks whether or not the quiz is completed or not. If the if statement is true, then showScores() is called and the score will be displayed as feedback for the user. However, if the if statement is false, it moves on to the else, where the questions in the list are displayed in order by initializing the questions and its choices using a for loop and displaying them. Then, the showProgress() function is called which shows which question the user is on at the bottom of the page.
 
 -----------------------------------------------------------------------
 3d. Provide a written response that does all three of the following:
@@ -174,58 +146,42 @@ Approx 200 words (for all subparts of 3d combined)
 
 i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-First call: In the checkAnswer procedure, if the option variable gets an argument with the correct answer, it will increase the score and go onto the next question. 
+First call: In the procedure, if the correct QuestionIndex() is matched with isCorrectAnswer(), the score will increase by one. Then, the questionIndex adds one moving on to the next question. 
 ```
-options.forEach((option) => {
-                if (option.value === currentQuestionAnswer) {
-                    Answer = option.labels[0].id
-                }
-            })
+    Quiz.prototype.guess = function(answer) {
+        if (this.getQuestionIndex().isCorrectAnswer(answer)) {
+            this.score++;
+        }
 
-            if (options[0].checked === false && options[1].checked === false && options[2].checked === false && options[3].checked == false) {
-                document.getElementById('option-modal').style.display = "flex"
-            }
+        this.questionIndex++;
+    }
 ```
 
 Second call: In the checkAnswer procedure, if the option variable gets an argument with the wrong answer, it will not change the score, but goes onto the next question. 
 ```
-options.forEach((option) => {
-                if (option.checked === true && option.value === currentQuestionAnswer) {
-                    document.getElementById(Answer).style.backgroundColor = "green"
-                    score++
-                    indexNumber++
-                    setTimeout(() => {
-                        questionNumber++
-                    }, 1000)
-                }
-
-                else if (option.checked && option.value !== currentQuestionAnswer) {
-                    const wrongLabelId = option.labels[0].id
-                    document.getElementById(wrongLabelId).style.backgroundColor = "red"
-                    document.getElementById(Answer).style.backgroundColor = "green"
-                    wrongAttempt++ //adds 1 to wrong attempts
-                    indexNumber++
-                    //set to delay question number till when next question loads
-                    setTimeout(() => {
-                        questionNumber++
-                    }, 1000)
-                }
-            })
-        }
+if (quiz.isEnded()) {
+            showScores();
+}
+function showScores() {
+    var gameOverHTML = "<h1>Result</h1>";
+    gameOverHTML += "<h2 id='score'> Your score: " + quiz.score + "</h2>";
+    var element = document.getElementById("quiz");
+    element.innerHTML = gameOverHTML;
+};
 ```
 ii. Describes what condition(s) is being tested by each call to the
 procedure
 
-Condition(s) tested by the first call: Answer is correct by user input (true condition)
+Condition(s) tested by the first call: If the user's response matches up with the correct answer inside of the question's variable, the score increases by one.
 
-Condition(s) tested by the second call: If answer is not correct by user input (false condition)
+Condition(s) tested by the second call: If the quiz has ended, then the showScores() function will be called to display the scores to the user.
 
 
 iii. Identifies the result of each call
 
-Result of the first call: Score variable increases, index number increases, moves onto next question
+Result of the first call: Score variable increases, index number increases and the quiz moves onto the next question
 
-Result of the second call: Score variable stays the same, index number increases, question number increases, wrong attempt variable increases
+Result of the second call: Score of the user is shown through the function showScores() if it has been recognized that the quiz is over.
 
 ---------------------------------------------------------------
 END OF WRITTEN RESPONSES
