@@ -6,4 +6,4 @@
 
 [Written responses to CollegeBoard prompts](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/wiki/Written-Responses-CB-Create-Task-Nat,-Tim,-Noa) - Link to all written responses, with questions written out in wiki.
 
-[1 min video that meets CB Create Task requirements](https://www.youtube.com/watch?v=_NU4owfmlQE) - Link to under 1 min video under 30 MB fits all requirements
+[1 min video that meets CB Create Task requirements](https://www.youtube.com/watch?v=tIFjXzPk2rs&feature=youtu.be) - Link to under 1 min video under 30 MB fits all requirements
