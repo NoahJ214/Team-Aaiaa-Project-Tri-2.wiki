@@ -1,2 +1,0 @@
-Design Idea
-Usage
