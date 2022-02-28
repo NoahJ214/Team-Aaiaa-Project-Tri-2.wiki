@@ -1,3 +1,5 @@
+[Design Idea](https://github.com/NoahJ214/Team-Aaiaa-Project-Tri-2/wiki/Create-Task-Description-Outline-William-Du)
+
 [Final Program Code](https://drive.google.com/file/d/1iV7pnINW1LMPgwSh6ZyAGmxxId9iYSJ-/view?usp=sharing)
 
 [Demonstration Video](https://drive.google.com/file/d/12OTtEZyJ-MlOzwODcYCgHx7iHca9JVuQ/view?usp=sharing)
