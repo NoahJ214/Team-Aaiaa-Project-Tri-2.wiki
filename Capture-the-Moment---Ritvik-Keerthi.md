@@ -1,0 +1,3 @@
+What can I do with Tech to improve mine or others education?
+
+- I think that this is a pretty interesting question and to answer it, we need to dive deeper on what has already been done. Products such as Amazon, Google, and sites like GoFundMe all have a broad impact on the world, and they all have to do with Tech. In terms of education, personally, I believe sites like KhanAcademy really help out people who need extra help in their education, which their teacher cannot provide (or does not have the time to provide for each individual student). Overall, I think that sites like KhanAcademy need to be more formally recognized due to the massive impact and change they have had on people, which I can also pull from a personal experience. 
